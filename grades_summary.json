@@ -1185,6 +1185,20 @@
     ]
   },
   "COMP3052": {
+    "2024_default": [
+      {
+        "name": "作业",
+        "percent": "10%"
+      },
+      {
+        "name": "实验",
+        "percent": "20%"
+      },
+      {
+        "name": "期末考试",
+        "percent": "70%"
+      }
+    ],
     "default": [
       {
         "name": "作业",
