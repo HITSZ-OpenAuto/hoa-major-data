@@ -1227,16 +1227,12 @@
     ],
     "default": [
       {
-        "name": "作业",
-        "percent": "20%"
-      },
-      {
         "name": "实验",
-        "percent": "20%"
+        "percent": "50%"
       },
       {
         "name": "期末考试",
-        "percent": "60%"
+        "percent": "50%"
       }
     ]
   },
